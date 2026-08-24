@@ -1,0 +1,30 @@
+---
+description: Operating rules for The Poet's Vault WordPress site control plane
+alwaysApply: true
+---
+
+# The Poet's Vault
+
+This repository is a **site control plane**, not a local WordPress codebase.
+Live site work happens through the **Novamira MCP** connector for `thepoetsvault.com`.
+
+## Scope
+
+- Prefer project docs in `docs/` and durable NovaMira memories over chat recall.
+- Before acting on remembered project status, verify live site state via MCP.
+- Do not operate on other client sites from this workspace.
+- Keep secrets out of Git. Use OAuth / env vars for MCP auth.
+
+## Content & commerce constraints
+
+- Never mention specific stock counts or quantities in customer-facing copy.
+- RSD titles must stay draft/unpublished until the post-RSD embargo lifts.
+- Weekly pre-order vinyl blog posts are created as drafts (author ThePoetsVault / user ID 12) for owner review before publish.
+- On Elementor v4 atomic runtime, wrap legacy widgets in top-level `e-flexbox` containers.
+
+## Preferred workflow
+
+1. Check relevant NovaMira memories and `docs/`.
+2. Confirm live state with MCP abilities.
+3. Make the smallest safe change.
+4. Update docs/memories when durable process or status changes.

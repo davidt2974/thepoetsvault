@@ -1,0 +1,24 @@
+# Local / machine-specific
+.DS_Store
+Thumbs.db
+*.log
+.env
+.env.*
+!.env.example
+
+# Editor / Cursor local state
+.cursor/*.log
+.vscode/
+
+# Exports may contain customer or order data — keep tracked examples intentional
+exports/*.csv
+exports/*.json
+exports/*.xml
+exports/*.sql
+!exports/.gitkeep
+!exports/README.md
+
+# Scratch
+tmp/
+temp/
+*.bak
