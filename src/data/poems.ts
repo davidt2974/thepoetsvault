@@ -1,0 +1,77 @@
+import type { Poem } from '../types'
+
+export const seedPoems: Poem[] = [
+  {
+    id: 'invictus',
+    title: 'Invictus',
+    author: 'William Ernest Henley',
+    year: 1888,
+    tags: ['courage', 'classic'],
+    body: [
+      'Out of the night that covers me,',
+      'Black as the pit from pole to pole,',
+      'I thank whatever gods may be',
+      'For my unconquerable soul.',
+      '',
+      'It matters not how strait the gate,',
+      'How charged with punishments the scroll,',
+      'I am the master of my fate,',
+      'I am the captain of my soul.',
+    ].join('\n'),
+  },
+  {
+    id: 'the-road-not-taken',
+    title: 'The Road Not Taken',
+    author: 'Robert Frost',
+    year: 1915,
+    tags: ['nature', 'choice', 'classic'],
+    body: [
+      'Two roads diverged in a yellow wood,',
+      'And sorry I could not travel both',
+      'And be one traveler, long I stood',
+      'And looked down one as far as I could',
+      'To where it bent in the undergrowth;',
+    ].join('\n'),
+  },
+  {
+    id: 'hope-is-the-thing-with-feathers',
+    title: 'Hope is the thing with feathers',
+    author: 'Emily Dickinson',
+    year: 1891,
+    tags: ['hope', 'nature'],
+    body: [
+      '"Hope" is the thing with feathers -',
+      'That perches in the soul -',
+      'And sings the tune without the words -',
+      'And never stops - at all -',
+    ].join('\n'),
+  },
+  {
+    id: 'still-i-rise',
+    title: 'Still I Rise',
+    author: 'Maya Angelou',
+    year: 1978,
+    tags: ['courage', 'resilience'],
+    body: [
+      'You may write me down in history',
+      'With your bitter, twisted lies,',
+      'You may trod me in the very dirt',
+      'But still, like dust, I’ll rise.',
+    ].join('\n'),
+  },
+  {
+    id: 'ozymandias',
+    title: 'Ozymandias',
+    author: 'Percy Bysshe Shelley',
+    year: 1818,
+    tags: ['time', 'classic'],
+    body: [
+      'I met a traveller from an antique land,',
+      'Who said—“Two vast and trunkless legs of stone',
+      'Stand in the desert. . . . Near them, on the sand,',
+      'Half sunk a shattered visage lies, whose frown,',
+      'And wrinkled lip, and sneer of cold command,',
+      'Tell that its sculptor well those passions read.”',
+    ].join('\n'),
+  },
+]

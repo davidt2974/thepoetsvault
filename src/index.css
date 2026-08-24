@@ -1,0 +1,46 @@
+:root {
+  --bg: #0f1020;
+  --bg-elevated: #191a2e;
+  --bg-card: #20223a;
+  --border: #2f3157;
+  --text: #ece9f5;
+  --text-muted: #9b9ac0;
+  --accent: #d9b06a;
+  --accent-strong: #f0c983;
+  --danger: #ff8a8a;
+
+  font-family: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif;
+  color-scheme: dark;
+  color: var(--text);
+  background-color: var(--bg);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  min-height: 100vh;
+}
+
+body {
+  background:
+    radial-gradient(1200px 600px at 80% -10%, rgba(217, 176, 106, 0.12), transparent),
+    radial-gradient(900px 500px at 0% 110%, rgba(94, 84, 173, 0.18), transparent),
+    var(--bg);
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
