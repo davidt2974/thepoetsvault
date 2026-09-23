@@ -1,0 +1,82 @@
+import type { Poem } from '../types'
+
+// Seed poems that populate the vault on first load. All are public-domain works.
+export const seedPoems: Poem[] = [
+  {
+    id: 'hope-is-the-thing-with-feathers',
+    title: 'Hope is the thing with feathers',
+    author: 'Emily Dickinson',
+    year: 1891,
+    tags: ['hope', 'nature', 'classic'],
+    lines: [
+      'Hope is the thing with feathers -',
+      'That perches in the soul -',
+      'And sings the tune without the words -',
+      'And never stops - at all -',
+      '',
+      'And sweetest - in the Gale - is heard -',
+      'And sore must be the storm -',
+      'That could abash the little Bird',
+      'That kept so many warm -',
+    ],
+  },
+  {
+    id: 'the-road-not-taken',
+    title: 'The Road Not Taken',
+    author: 'Robert Frost',
+    year: 1916,
+    tags: ['choices', 'nature', 'classic'],
+    lines: [
+      'Two roads diverged in a yellow wood,',
+      'And sorry I could not travel both',
+      'And be one traveler, long I stood',
+      'And looked down one as far as I could',
+      'To where it bent in the undergrowth;',
+    ],
+  },
+  {
+    id: 'invictus',
+    title: 'Invictus',
+    author: 'William Ernest Henley',
+    year: 1875,
+    tags: ['resilience', 'courage', 'classic'],
+    lines: [
+      'Out of the night that covers me,',
+      'Black as the pit from pole to pole,',
+      'I thank whatever gods may be',
+      'For my unconquerable soul.',
+      '',
+      'It matters not how strait the gate,',
+      'How charged with punishments the scroll,',
+      'I am the master of my fate,',
+      'I am the captain of my soul.',
+    ],
+  },
+  {
+    id: 'a-dream-within-a-dream',
+    title: 'A Dream Within a Dream',
+    author: 'Edgar Allan Poe',
+    year: 1849,
+    tags: ['dreams', 'time', 'classic'],
+    lines: [
+      'Take this kiss upon the brow!',
+      'And, in parting from you now,',
+      'Thus much let me avow -',
+      'You are not wrong, who deem',
+      'That my days have been a dream;',
+    ],
+  },
+  {
+    id: 'she-walks-in-beauty',
+    title: 'She Walks in Beauty',
+    author: 'Lord Byron',
+    year: 1814,
+    tags: ['beauty', 'love', 'classic'],
+    lines: [
+      'She walks in beauty, like the night',
+      'Of cloudless climes and starry skies;',
+      'And all that\u2019s best of dark and bright',
+      'Meet in her aspect and her eyes;',
+    ],
+  },
+]

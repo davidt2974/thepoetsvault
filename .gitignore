@@ -6,6 +6,11 @@ Thumbs.db
 .env.*
 !.env.example
 
+# Node / build artifacts
+node_modules/
+dist/
+*.tsbuildinfo
+
 # Editor / Cursor local state
 .cursor/*.log
 .vscode/
